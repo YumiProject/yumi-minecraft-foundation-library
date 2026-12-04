@@ -10,6 +10,7 @@ package dev.yumi.mc.core.mixin.crash;
 
 import dev.yumi.mc.core.api.CrashReportEvents;
 import net.minecraft.CrashReportCategory;
+import net.minecraft.CrashReportUtil;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.LevelHeightAccessor;
 import net.minecraft.world.level.block.state.BlockState;
@@ -19,8 +20,8 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-@Mixin(CrashReportCategory.class)
-class CrashReportCategoryMixin {
+@Mixin(CrashReportUtil.class)
+class CrashReportUtilMixin {
 	@Inject(method = "populateBlockDetails", at = @At("TAIL"))
 	private static void yumi$onPopulateBlockCrashDetails(
 			CrashReportCategory crashReportCategory, LevelHeightAccessor level, BlockPos pos, @Nullable BlockState state, CallbackInfo ci

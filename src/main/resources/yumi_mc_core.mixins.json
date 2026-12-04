@@ -7,9 +7,10 @@
 	},
 	"mixins": [
 		"BootstrapMixin",
-		"BuiltInRegistriesMixin",
+		"BuiltInRegistriesAccessor",
+		"BuiltInRegistryBuilderMixin",
 		"crash.BlockEntityMixin",
-		"crash.CrashReportCategoryMixin",
+		"crash.CrashReportUtilMixin",
 		"crash.CrashReportMixin",
 		"crash.EntityMixin",
 		"crash.LevelMixin",

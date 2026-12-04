@@ -105,7 +105,7 @@ public final class CrashReportEvents {
 
 	/**
 	 * The crash report block details population event.
-	 * This event is invoked when {@link CrashReportCategory#populateBlockDetails(CrashReportCategory, LevelHeightAccessor, BlockPos, BlockState)}
+	 * This event is invoked when {@link net.minecraft.CrashReportUtil#populateBlockDetails(CrashReportCategory, LevelHeightAccessor, BlockPos, BlockState)}
 	 * is called.
 	 *
 	 * @see BlockDetailsPopulation

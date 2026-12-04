@@ -23,3 +23,9 @@
 ### 1.1.3
 
 - Updated Minecraft dependency constraints.
+
+## 1.2.0
+
+- Updated to Minecraft 26.4.
+  - Fixed crash report event injections.
+  - Fixed `yumi:init` entrypoint injection.
