@@ -10,7 +10,7 @@ yumi-commons = "2.0.0"
 
 # Gradle
 gradle-licenser = "4.0.+"
-gradle-loom = "1.17.+"
+gradle-loom = "1.19.+"
 gradle-lambdamcdev = "3.0.+"
 gradle-nexus-publish = "2.0.0"
 gson = "2.11.0"

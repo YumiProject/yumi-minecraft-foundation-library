@@ -105,14 +105,14 @@ loom {
 	}
 	runs {
 		register("testmodClient") {
-			configName = "Testmod Client"
+			displayName = "Testmod Client"
 			client()
-			source(testmod)
+			sourceSet = testmod.name
 		}
 		register("testServer") {
-			configName = "Testmod Server"
+			displayName = "Testmod Server"
 			server()
-			source(testmod)
+			sourceSet = testmod.name
 		}
 	}
 }
