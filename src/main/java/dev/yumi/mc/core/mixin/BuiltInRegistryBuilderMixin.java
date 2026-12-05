@@ -17,7 +17,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(BuiltinRegistryBuilder.class)
 abstract class BuiltInRegistryBuilderMixin {
-	@Inject(method = "bootStrap", at = @At(value = "INVOKE", target = "Lnet/minecraft/core/registries/BuiltinRegistryBuilder;freeze()V"))
+	@Inject(method = "createContents", at = @At("RETURN"))
 	private void onInitialize(CallbackInfo ci) {
 		if ((Object) this == BuiltInRegistriesAccessor.getBUILDER()) {
 			YumiFoundationMod.initialize();

@@ -29,3 +29,7 @@
 - Updated to Minecraft 26.4.
   - Fixed crash report event injections.
   - Fixed `yumi:init` entrypoint injection.
+
+### 1.2.1
+
+- Fixed incompatible `yumi:init` entrypoint injection with Fabric API.
