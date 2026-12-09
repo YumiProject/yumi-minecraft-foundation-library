@@ -1,8 +1,8 @@
 [versions]
-minecraft = "26.4-rc-1"
+minecraft = "26.4"
 fabric-loader = "0.20.1"
 neoforge-loader = "12.0.17"
-neoforge-api = "26.3.0.119"
+neoforge-api = "26.4.0.0-beta"
 
 # Dependencies
 jspecify = "1.0.0"

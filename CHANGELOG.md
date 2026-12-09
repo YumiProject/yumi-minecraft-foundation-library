@@ -33,3 +33,7 @@
 ### 1.2.1
 
 - Fixed incompatible `yumi:init` entrypoint injection with Fabric API.
+
+### 1.2.2
+
+- Fixed crash on NeoForge.

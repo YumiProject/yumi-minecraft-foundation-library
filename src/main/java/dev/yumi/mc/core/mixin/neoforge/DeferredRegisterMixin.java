@@ -9,6 +9,7 @@
 package dev.yumi.mc.core.mixin.neoforge;
 
 import dev.yumi.mc.core.impl.neoforge.DeferredRegisterUndeferrer;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.Identifier;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.neoforged.neoforge.registries.RegisterEvent;
@@ -38,7 +39,12 @@ abstract class DeferredRegisterMixin implements DeferredRegisterUndeferrer {
 	@Override
 	public void yumi$registerNow() {
 		var $this = (DeferredRegister<?>) (Object) this;
-		this.addEntries(RegisterEventAccessor.yumi$init($this.getRegistryKey(), $this.getRegistry().get()));
+		var key = $this.getRegistryKey();
+
+		var registry = BuiltInRegistries.REGISTRY.getValue(key.identifier());
+		if (registry == null) return;
+
+		this.addEntries(RegisterEventAccessor.yumi$init(registry));
 		this.seenRegisterEvent = false;
 		this.entries.clear();
 		this.aliases.clear();

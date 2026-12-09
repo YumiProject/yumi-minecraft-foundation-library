@@ -9,7 +9,6 @@
 package dev.yumi.mc.core.mixin.neoforge;
 
 import net.minecraft.core.Registry;
-import net.minecraft.resources.ResourceKey;
 import net.neoforged.neoforge.registries.RegisterEvent;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.gen.Invoker;
@@ -17,7 +16,7 @@ import org.spongepowered.asm.mixin.gen.Invoker;
 @Mixin(RegisterEvent.class)
 public interface RegisterEventAccessor {
 	@Invoker("<init>")
-	static RegisterEvent yumi$init(ResourceKey<? extends Registry<?>> registryKey, Registry<?> registry) {
+	static RegisterEvent yumi$init(Registry<?> registry) {
 		throw new IllegalStateException("Mixin injection failed.");
 	}
 }
