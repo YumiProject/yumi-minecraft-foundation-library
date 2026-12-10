@@ -23,6 +23,7 @@ import org.jspecify.annotations.NullMarked;
  * @since 1.0.0
  * @see dev.yumi.mc.core.api.entrypoint.ModInitializer
  * @see dev.yumi.mc.core.api.entrypoint.client.ClientModInitializer
+ * @see dev.yumi.mc.core.api.entrypoint.client.ClientModBootstrapInitializer
  * @see dev.yumi.mc.core.api.entrypoint Entrypoints - Registering entrypoints
  */
 @NullMarked

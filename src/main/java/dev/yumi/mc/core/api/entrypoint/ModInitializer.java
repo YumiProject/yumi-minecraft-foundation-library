@@ -21,6 +21,7 @@ import dev.yumi.mc.core.api.ModContainer;
  * @version 1.0.0
  * @since 1.0.0
  * @see dev.yumi.mc.core.api.entrypoint.client.ClientModInitializer
+ * @see dev.yumi.mc.core.api.entrypoint.client.ClientModBootstrapInitializer
  * @see dev.yumi.mc.core.api.entrypoint.server.DedicatedServerModInitializer
  * @see dev.yumi.mc.core.api.entrypoint Entrypoints - Registering entrypoints
  */

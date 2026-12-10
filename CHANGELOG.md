@@ -37,3 +37,7 @@
 ### 1.2.2
 
 - Fixed crash on NeoForge.
+
+## 1.3.0
+
+- Added `yumi:client_bootstrap` entrypoint to accommodate new client registries lifecycle.

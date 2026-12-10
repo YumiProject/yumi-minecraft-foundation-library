@@ -17,6 +17,9 @@
 			"yumi:client_init": [
 				"dev.yumi.mc.core.test.client.TestClientModInitializer"
 			],
+			"yumi:client_bootstrap": [
+				"dev.yumi.mc.core.test.client.TestClientModBootstrapInitializer"
+			],
 			"yumi:dedicated_server_init": [
 				"dev.yumi.mc.core.test.server.TestDedicatedServerModInitializer"
 			]

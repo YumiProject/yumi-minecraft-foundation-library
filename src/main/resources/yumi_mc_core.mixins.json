@@ -10,13 +10,15 @@
 		"BuiltInRegistriesAccessor",
 		"BuiltInRegistryBuilderMixin",
 		"crash.BlockEntityMixin",
-		"crash.CrashReportUtilMixin",
 		"crash.CrashReportMixin",
+		"crash.CrashReportUtilMixin",
 		"crash.EntityMixin",
 		"crash.LevelMixin",
 		"crash.SystemReportMixin"
 	],
 	"client": [
+		"client.BuiltInClientRegistriesAccessor",
+		"client.BuiltInRegistryBuilderMixin",
 		"client.MinecraftClientMixin"
 	],
 	"server": [
